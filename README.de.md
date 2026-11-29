@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.4.3 · **Zuletzt aktualisiert:** 2026-11-22
+**Version:** 2.5.0 · **Zuletzt aktualisiert:** 2026-11-29
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -98,3 +98,9 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 ## Zusammenfassung
 
 Ein inoffizielles Notizbuch für LinkedIn-Beiträge in einer einzigen Datei: ein Reiter „Archiv“ für von Hand eingefügte Texte und ein Reiter „Galerie“, der öffentliche Beiträge über das offizielle Einbettungs-iframe von LinkedIn anzeigt. Es scrapt LinkedIn nicht und nutzt dessen API nicht. Die Daten werden in localStorage gehalten; die Galerie kontaktiert www.linkedin.com (das deine IP und die Beitragsadresse sieht). 8 Oberflächensprachen, JSON-Sicherung, Markdown-Export, Eintrag kopieren, Warnung bei doppelten Links, Tastenkürzel (/ und n), Druck-Stylesheet. Lizenz: MIT (siehe LICENSE).
+
+## Plattform-Zusammenfassung, Fragilität und `.fff.json`-Umschlag (2.5.0)
+
+- **Sichtbare Zusammenfassung „Was die Plattform sieht / was lokal bleibt“** (LinkedIn) über den Tabs, in 8 Sprachen.
+- **Markierung „fragil“ mit Prüfdatum (2026-11-29):** Die Galerie hängt von LinkedIns Einbettung ab; das Datum betrifft nur die automatisierten Tests (lokaler Frame-Ersatz); die echte Einbettung ließ sich nicht ausprobieren.
+- **Lokales Archiv im Umschlag:** Jede Notiz hat die Schaltfläche „.fff.json-Umschlag“ (Text, Archivdatum und SHA-256-Fingerabdruck des Integritätsprotokolls; Form „compat“, `text/plain`). Keine neuen Netzwerkanfragen. Die neuen Texte sind KI-gestützte Übersetzungen.

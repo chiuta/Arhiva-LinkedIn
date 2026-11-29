@@ -2,6 +2,11 @@
 
 Format SemVer (MAJOR.MINOR.PATCH).
 
+## 2.5.0 — 2026-11-29
+
+- Nou: rezumat vizibil „Ce vede platforma / ce rămâne local” (8 limbi) cu marcajul „fragil” și data ultimei verificări (2026-11-29; doar teste automate cu înlocuitor local al cadrului, embed-ul real LinkedIn netestat).
+- Nou: butonul „Plic .fff.json” pe fiecare notă din Arhivă (text, data arhivării, aceeași amprentă SHA-256 din jurnalul de integritate, starea sigiliului). Fără cereri noi de rețea. Textele noi în fr/it/es/pt/de/hu sunt traduceri asistate de AI.
+
 ## 2.4.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii

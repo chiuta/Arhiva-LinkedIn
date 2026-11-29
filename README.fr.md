@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version :** 2.4.3 · **Dernière mise à jour :** 2026-11-22
+**Version :** 2.5.0 · **Dernière mise à jour :** 2026-11-29
 
 Langues de l'interface : **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -99,3 +99,8 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 Un carnet non officiel, en un seul fichier, pour les publications LinkedIn : un onglet Archive pour le texte que vous collez manuellement, et un onglet Galerie qui affiche les publications publiques via l'iframe d'intégration officielle de LinkedIn. Il n'extrait pas de données de LinkedIn et n'utilise pas son API. Les données sont conservées dans localStorage ; la Galerie contacte www.linkedin.com (qui voit votre IP et l'adresse de la publication). Interface en 8 langues, sauvegarde JSON, export Markdown, copie d'une entrée, avertissement en cas de lien en double, raccourcis clavier (/ et n), feuille de style d'impression. Licence : MIT (voir LICENSE).
 
+## Résumé par plateforme, fragilité et enveloppe `.fff.json` (2.5.0)
+
+- **Résumé visible « Ce que voit la plateforme / ce qui reste local »** (LinkedIn) au-dessus des onglets, en 8 langues.
+- **Marqueur « fragile » avec date de vérification (2026-11-29) :** la Galerie dépend de l'intégration LinkedIn ; la date ne concerne que les tests automatisés (substitut local du cadre) ; l'intégration réelle n'a pas pu être essayée.
+- **Archive locale en enveloppe :** chaque note a un bouton « Enveloppe .fff.json » (texte, date d'archivage et empreinte SHA-256 du journal d'intégrité ; forme « compat », `text/plain`). Aucune nouvelle requête réseau. Les nouveaux textes sont des traductions assistées par IA.

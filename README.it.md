@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versione:** 2.4.3 · **Ultimo aggiornamento:** 2026-11-22
+**Versione:** 2.5.0 · **Ultimo aggiornamento:** 2026-11-29
 
 Lingue dell'interfaccia: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -98,3 +98,9 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf
 ## Riepilogo
 
 Un taccuino non ufficiale, in un unico file, per i post di LinkedIn: una scheda Archivio per il testo incollato a mano e una scheda Galleria che mostra post pubblici tramite l'iframe di incorporamento ufficiale di LinkedIn. Non fa scraping di LinkedIn né usa la sua API. I dati sono conservati in localStorage; la Galleria contatta www.linkedin.com (che vede il tuo IP e l'indirizzo del post). 8 lingue dell'interfaccia, backup JSON, esportazione Markdown, copia della voce, avviso di link duplicato, scorciatoie da tastiera (/ e n), foglio di stile per la stampa. Licenza: MIT (vedi LICENSE).
+
+## Riepilogo per piattaforma, fragilità e busta `.fff.json` (2.5.0)
+
+- **Riepilogo visibile «Cosa vede la piattaforma / cosa resta in locale»** (LinkedIn) sopra le schede, in 8 lingue.
+- **Indicatore «fragile» con data di verifica (2026-11-29):** la Galleria dipende dall'embed di LinkedIn; la data riguarda solo i test automatici (sostituto locale del frame); l'embed reale non si è potuto provare.
+- **Archivio locale in busta:** ogni nota ha il pulsante «Busta .fff.json» (testo, data di archiviazione e impronta SHA-256 del registro di integrità; forma «compat», `text/plain`). Nessuna nuova richiesta di rete. I nuovi testi sono traduzioni assistite da IA.

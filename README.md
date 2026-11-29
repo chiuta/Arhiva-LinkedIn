@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.4.3 · **Last updated:** 2026-11-22
+**Version:** 2.5.0 · **Last updated:** 2026-11-29
 
 **Status:** stable · **Offline:** complete for the Archive; the Gallery needs internet (loads LinkedIn's official embed, only after you press "Load post").
 
@@ -111,3 +111,9 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 ## English summary
 
 A single-file, unofficial notebook for LinkedIn posts: an Archive tab for text you paste manually, and a Gallery tab that shows public posts through LinkedIn's official embed iframe. It does not scrape LinkedIn or use its API. Data is kept in localStorage; the Gallery contacts www.linkedin.com (which sees your IP and the post address). 8 UI languages, JSON backup, Markdown export, copy-entry, duplicate-link warning, keyboard shortcuts (/ and n), print stylesheet. License: MIT (see LICENSE).
+
+## Platform summary, fragility and `.fff.json` envelope (2.5.0)
+
+- **Visible summary “What the platform sees / what stays local”** (LinkedIn) above the tabs, in 8 languages: nothing in the Archive tab; in the Gallery tab LinkedIn receives your IP and the post address.
+- **“Fragile” marker with a check date (2026-11-29):** the Gallery depends on LinkedIn’s embed. The date refers to the automated tests only (with a local stand-in for the frame); the real LinkedIn embed could **not** be tried from the development environment.
+- **Local archive in an envelope:** each Archive note has an “.fff.json envelope” button: the note text, the archive date and the same SHA-256 fingerprint used by the integrity journal (`source.id = sha256:<fingerprint>`; compat transport form, `text/plain`; the journal seal status is included). No new network requests. The new texts in fr/it/es/pt/de/hu are AI-assisted translations.

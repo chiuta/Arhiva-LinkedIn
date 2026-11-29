@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.4.3 · **Ultima actualizare:** 2026-11-22
+**Versiune:** 2.5.0 · **Ultima actualizare:** 2026-11-29
 
 **Stare:** stabil · **Offline:** complet pentru Arhivă; Galeria cere internet (încarcă embed-ul oficial LinkedIn, doar după ce apeși „Încarcă postarea”).
 
@@ -111,3 +111,9 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 ## Rezumat
 
 Un caiet neoficial într-un singur fișier pentru postări LinkedIn: o filă Arhivă pentru textul lipit manual și o filă Galerie care arată postări publice prin iframe-ul oficial de încorporare LinkedIn. Nu extrage date de pe LinkedIn și nu folosește API-ul acestuia. Datele se păstrează în localStorage; Galeria contactează www.linkedin.com (care vede adresa ta IP și adresa postării). 8 limbi de interfață, copie de siguranță JSON, export Markdown, copiere intrare, avertisment pentru linkuri duplicate, scurtături de tastatură (/ și n), foaie de stil pentru tipărire. Licență: MIT (vezi LICENSE).
+
+## Rezumat per platformă, fragilitate și plic `.fff.json` (2.5.0)
+
+- **Rezumat vizibil „Ce vede platforma / ce rămâne local”** (LinkedIn) deasupra filelor, în 8 limbi: nimic în fila Arhivă; în Galerie, LinkedIn primește IP-ul tău și adresa postării.
+- **Marcaj „fragil” cu data verificării (2026-11-29):** Galeria depinde de embed-ul LinkedIn. Data se referă doar la testele automate (cu un înlocuitor local al cadrului); embed-ul real LinkedIn **nu** a putut fi încercat din mediul de dezvoltare.
+- **Arhivă locală în plic:** fiecare notă din Arhivă are butonul „Plic .fff.json”: textul notei, data arhivării și aceeași amprentă SHA-256 din jurnalul de integritate (`source.id = sha256:<amprenta>`; forma de transport „compat”, `text/plain`; include starea sigiliului din jurnal). Nicio cerere nouă de rețea. Textele noi în fr/it/es/pt/de/hu sunt traduceri asistate de AI.

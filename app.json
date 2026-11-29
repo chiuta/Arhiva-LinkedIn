@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "arhiva-linkedin",
   "name": "Arhivă & Galerie LinkedIn — clipe salvate fără cont",
-  "version": "2.4.3",
-  "updated": "2026-11-22",
+  "version": "2.5.0",
+  "updated": "2026-11-29",
   "description": "Arhivă personală de postări LinkedIn salvate manual și galerie de postări publice prin embed oficial LinkedIn. Datele rămân în browser; galeria încarcă conținut de la LinkedIn.",
   "egress": [
     {
@@ -23,8 +23,8 @@
   "storageKeys": [
     "arhiva-linkedin.journal"
   ],
-  "sizeBytes": 683105,
-  "sha256": "d3e5af7643d1ec626ba0bb0f465daea40f70b2eac3af79925416bc49b88388c8",
+  "sizeBytes": 696218,
+  "sha256": "502f96a636da5d00d3e6d809ce8422b5095c1fefd3cfff4274f771f0d9e92b4f",
   "csp": {
     "present": true,
     "directives": {

@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versión:** 2.4.3 · **Última actualización:** 2026-11-22
+**Versión:** 2.5.0 · **Última actualización:** 2026-11-29
 
 Idiomas de la interfaz: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -98,3 +98,9 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 ## Resumen
 
 Un cuaderno no oficial de un único archivo para publicaciones de LinkedIn: una pestaña Archivo para el texto que pegas manualmente y una pestaña Galería que muestra publicaciones públicas mediante el iframe de incrustación oficial de LinkedIn. No extrae datos de LinkedIn ni usa su API. Los datos se guardan en localStorage; la Galería contacta con www.linkedin.com (que ve tu IP y la dirección de la publicación). Interfaz en 8 idiomas, copia de seguridad JSON, exportación a Markdown, copia de entradas, aviso de enlace duplicado, atajos de teclado (/ y n), hoja de estilo de impresión. Licencia: MIT (véase LICENSE).
+
+## Resumen por plataforma, fragilidad y sobre `.fff.json` (2.5.0)
+
+- **Resumen visible «Qué ve la plataforma / qué queda en local»** (LinkedIn) sobre las pestañas, en 8 idiomas.
+- **Marca «frágil» con fecha de comprobación (2026-11-29):** la Galería depende de la inserción de LinkedIn; la fecha solo se refiere a las pruebas automáticas (sustituto local del marco); la inserción real no pudo probarse.
+- **Archivo local en sobre:** cada nota tiene el botón «Sobre .fff.json» (texto, fecha de archivo y huella SHA-256 del registro de integridad; forma «compat», `text/plain`). Sin nuevas peticiones de red. Los textos nuevos son traducciones asistidas por IA.

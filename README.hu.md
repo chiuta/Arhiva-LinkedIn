@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.4.3 · **Utolsó frissítés:** 2026-11-22
+**Verzió:** 2.5.0 · **Utolsó frissítés:** 2026-11-29
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
@@ -97,3 +97,9 @@ Alexio — Alexandru-Ionuț Chiuță, elérhetőség: alexio@trom.tf
 
 ## Összefoglaló
 Egyfájlos, nem hivatalos jegyzetfüzet LinkedIn-bejegyzésekhez: az Archívum fülön kézzel beillesztett szöveget tárolhatsz, a Galéria fül pedig a nyilvános bejegyzéseket a LinkedIn hivatalos beágyazott iframe-jén keresztül mutatja. Nem scrape-eli a LinkedInt, és nem használja az API-ját. Az adatok a localStorage-ban vannak; a Galéria a www.linkedin.com címet éri el (amely látja az IP-címedet és a bejegyzés címét). 8 felületi nyelv, JSON-mentés, Markdown-export, bejegyzés másolása, ismétlődő hivatkozás figyelmeztetés, billentyűparancsok (/ és n), nyomtatási stíluslap. Licenc: MIT (lásd LICENSE).
+
+## Platformonkénti összefoglaló, törékenység és `.fff.json` boríték (2.5.0)
+
+- **Látható összefoglaló „Mit lát a platform / mi marad helyben”** (LinkedIn) a lapok felett, 8 nyelven.
+- **„Törékeny” jelölés ellenőrzési dátummal (2026-11-29):** a Galéria a LinkedIn beágyazásától függ; a dátum csak az automatizált tesztekre vonatkozik (helyi keretpótlás); a valódi beágyazást nem lehetett kipróbálni.
+- **Helyi archívum borítékban:** minden jegyzethez tartozik egy „.fff.json boríték” gomb (szöveg, archiválási dátum és a sértetlenségi napló SHA-256 ujjlenyomata; „compat” forma, `text/plain`). Nincs új hálózati kérés. Az új szövegek MI-támogatott fordítások.
