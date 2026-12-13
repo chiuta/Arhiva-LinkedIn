@@ -102,7 +102,7 @@ Descarcă `index.html` și deschide-l în browser. Fila Arhivă funcționează c
 
 ## Licență
 
-MIT — vezi fișierul [LICENSE](LICENSE).
+Apache-2.0 — vezi fișierul [LICENSE](LICENSE).
 
 ## Autor
 
@@ -110,4 +110,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-Un caiet neoficial într-un singur fișier pentru postări LinkedIn: o filă Arhivă pentru textul lipit manual și o filă Galerie care arată postări publice prin iframe-ul oficial de încorporare LinkedIn. Nu extrage date de pe LinkedIn și nu folosește API-ul acestuia. Datele se păstrează în localStorage; Galeria contactează www.linkedin.com (care vede adresa ta IP și adresa postării). 8 limbi de interfață, copie de siguranță JSON, export Markdown, copiere intrare, avertisment pentru linkuri duplicate, scurtături de tastatură (/ și n), foaie de stil pentru tipărire. Licență: MIT (vezi LICENSE).
+Un caiet neoficial într-un singur fișier pentru postări LinkedIn: o filă Arhivă pentru textul lipit manual și o filă Galerie care arată postări publice prin iframe-ul oficial de încorporare LinkedIn. Nu extrage date de pe LinkedIn și nu folosește API-ul acestuia. Datele se păstrează în localStorage; Galeria contactează www.linkedin.com (care vede adresa ta IP și adresa postării). 8 limbi de interfață, copie de siguranță JSON, export Markdown, copiere intrare, avertisment pentru linkuri duplicate, scurtături de tastatură (/ și n), foaie de stil pentru tipărire. Licență: Apache-2.0 (vezi LICENSE).

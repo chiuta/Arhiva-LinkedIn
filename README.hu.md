@@ -89,11 +89,11 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben. Az Archívu
 
 ## Licenc
 
-MIT — lásd a [LICENSE](LICENSE) fájlt.
+Apache-2.0 — lásd a [LICENSE](LICENSE) fájlt.
 
 ## Szerző
 
 Alexio — Alexandru-Ionuț Chiuță, elérhetőség: alexio@trom.tf
 
 ## Összefoglaló
-Egyfájlos, nem hivatalos jegyzetfüzet LinkedIn-bejegyzésekhez: az Archívum fülön kézzel beillesztett szöveget tárolhatsz, a Galéria fül pedig a nyilvános bejegyzéseket a LinkedIn hivatalos beágyazott iframe-jén keresztül mutatja. Nem scrape-eli a LinkedInt, és nem használja az API-ját. Az adatok a localStorage-ban vannak; a Galéria a www.linkedin.com címet éri el (amely látja az IP-címedet és a bejegyzés címét). 8 felületi nyelv, JSON-mentés, Markdown-export, bejegyzés másolása, ismétlődő hivatkozás figyelmeztetés, billentyűparancsok (/ és n), nyomtatási stíluslap. Licenc: MIT (lásd LICENSE).
+Egyfájlos, nem hivatalos jegyzetfüzet LinkedIn-bejegyzésekhez: az Archívum fülön kézzel beillesztett szöveget tárolhatsz, a Galéria fül pedig a nyilvános bejegyzéseket a LinkedIn hivatalos beágyazott iframe-jén keresztül mutatja. Nem scrape-eli a LinkedInt, és nem használja az API-ját. Az adatok a localStorage-ban vannak; a Galéria a www.linkedin.com címet éri el (amely látja az IP-címedet és a bejegyzés címét). 8 felületi nyelv, JSON-mentés, Markdown-export, bejegyzés másolása, ismétlődő hivatkozás figyelmeztetés, billentyűparancsok (/ és n), nyomtatási stíluslap. Licenc: Apache-2.0 (lásd LICENSE).

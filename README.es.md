@@ -89,7 +89,7 @@ Descarga `index.html` y ábrelo en un navegador. La pestaña Archivo funciona po
 
 ## Licencia
 
-MIT — véase el archivo [LICENSE](LICENSE).
+Apache-2.0 — véase el archivo [LICENSE](LICENSE).
 
 ## Autor
 
@@ -97,4 +97,4 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumen
 
-Un cuaderno no oficial de un único archivo para publicaciones de LinkedIn: una pestaña Archivo para el texto que pegas manualmente y una pestaña Galería que muestra publicaciones públicas mediante el iframe de incrustación oficial de LinkedIn. No extrae datos de LinkedIn ni usa su API. Los datos se guardan en localStorage; la Galería contacta con www.linkedin.com (que ve tu IP y la dirección de la publicación). Interfaz en 8 idiomas, copia de seguridad JSON, exportación a Markdown, copia de entradas, aviso de enlace duplicado, atajos de teclado (/ y n), hoja de estilo de impresión. Licencia: MIT (véase LICENSE).
+Un cuaderno no oficial de un único archivo para publicaciones de LinkedIn: una pestaña Archivo para el texto que pegas manualmente y una pestaña Galería que muestra publicaciones públicas mediante el iframe de incrustación oficial de LinkedIn. No extrae datos de LinkedIn ni usa su API. Los datos se guardan en localStorage; la Galería contacta con www.linkedin.com (que ve tu IP y la dirección de la publicación). Interfaz en 8 idiomas, copia de seguridad JSON, exportación a Markdown, copia de entradas, aviso de enlace duplicado, atajos de teclado (/ y n), hoja de estilo de impresión. Licencia: Apache-2.0 (véase LICENSE).

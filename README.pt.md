@@ -89,7 +89,7 @@ Descarrega `index.html` e abre-o num navegador. O separador Arquivo funciona tot
 
 ## Licença
 
-MIT — ver o ficheiro [LICENSE](LICENSE).
+Apache-2.0 — ver o ficheiro [LICENSE](LICENSE).
 
 ## Autor
 
@@ -97,4 +97,4 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumo
 
-Um caderno não oficial, num único ficheiro, para publicações do LinkedIn: um separador Arquivo para texto que cola manualmente e um separador Galeria que mostra publicações públicas através do iframe de incorporação oficial do LinkedIn. Não faz scraping do LinkedIn nem usa a sua API. Os dados são guardados em localStorage; a Galeria contacta www.linkedin.com (que vê o seu IP e o endereço da publicação). 8 idiomas de interface, cópia de segurança JSON, exportação Markdown, copiar entrada, aviso de ligação duplicada, atalhos de teclado (/ e n), folha de estilo de impressão. Licença: MIT (ver LICENSE).
+Um caderno não oficial, num único ficheiro, para publicações do LinkedIn: um separador Arquivo para texto que cola manualmente e um separador Galeria que mostra publicações públicas através do iframe de incorporação oficial do LinkedIn. Não faz scraping do LinkedIn nem usa a sua API. Os dados são guardados em localStorage; a Galeria contacta www.linkedin.com (que vê o seu IP e o endereço da publicação). 8 idiomas de interface, cópia de segurança JSON, exportação Markdown, copiar entrada, aviso de ligação duplicada, atalhos de teclado (/ e n), folha de estilo de impressão. Licença: Apache-2.0 (ver LICENSE).

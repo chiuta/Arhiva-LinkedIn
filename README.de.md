@@ -89,7 +89,7 @@ Lade `index.html` herunter und öffne sie in einem Browser. Der Tab Archiv funkt
 
 ## Lizenz
 
-MIT — siehe die Datei [LICENSE](LICENSE).
+Apache-2.0 — siehe die Datei [LICENSE](LICENSE).
 
 ## Autor
 
@@ -97,4 +97,4 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-Ein inoffizielles Notizbuch für LinkedIn-Beiträge in einer einzigen Datei: ein Reiter „Archiv“ für von Hand eingefügte Texte und ein Reiter „Galerie“, der öffentliche Beiträge über das offizielle Einbettungs-iframe von LinkedIn anzeigt. Es scrapt LinkedIn nicht und nutzt dessen API nicht. Die Daten werden in localStorage gehalten; die Galerie kontaktiert www.linkedin.com (das deine IP und die Beitragsadresse sieht). 8 Oberflächensprachen, JSON-Sicherung, Markdown-Export, Eintrag kopieren, Warnung bei doppelten Links, Tastenkürzel (/ und n), Druck-Stylesheet. Lizenz: MIT (siehe LICENSE).
+Ein inoffizielles Notizbuch für LinkedIn-Beiträge in einer einzigen Datei: ein Reiter „Archiv“ für von Hand eingefügte Texte und ein Reiter „Galerie“, der öffentliche Beiträge über das offizielle Einbettungs-iframe von LinkedIn anzeigt. Es scrapt LinkedIn nicht und nutzt dessen API nicht. Die Daten werden in localStorage gehalten; die Galerie kontaktiert www.linkedin.com (das deine IP und die Beitragsadresse sieht). 8 Oberflächensprachen, JSON-Sicherung, Markdown-Export, Eintrag kopieren, Warnung bei doppelten Links, Tastenkürzel (/ und n), Druck-Stylesheet. Lizenz: Apache-2.0 (siehe LICENSE).

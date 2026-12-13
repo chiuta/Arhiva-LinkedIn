@@ -89,7 +89,7 @@ Scarica `index.html` e aprilo in un browser. La scheda Archivio funziona complet
 
 ## Licenza
 
-MIT — vedi il file [LICENSE](LICENSE).
+Apache-2.0 — vedi il file [LICENSE](LICENSE).
 
 ## Autore
 
@@ -97,4 +97,4 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf
 
 ## Riepilogo
 
-Un taccuino non ufficiale, in un unico file, per i post di LinkedIn: una scheda Archivio per il testo incollato a mano e una scheda Galleria che mostra post pubblici tramite l'iframe di incorporamento ufficiale di LinkedIn. Non fa scraping di LinkedIn né usa la sua API. I dati sono conservati in localStorage; la Galleria contatta www.linkedin.com (che vede il tuo IP e l'indirizzo del post). 8 lingue dell'interfaccia, backup JSON, esportazione Markdown, copia della voce, avviso di link duplicato, scorciatoie da tastiera (/ e n), foglio di stile per la stampa. Licenza: MIT (vedi LICENSE).
+Un taccuino non ufficiale, in un unico file, per i post di LinkedIn: una scheda Archivio per il testo incollato a mano e una scheda Galleria che mostra post pubblici tramite l'iframe di incorporamento ufficiale di LinkedIn. Non fa scraping di LinkedIn né usa la sua API. I dati sono conservati in localStorage; la Galleria contatta www.linkedin.com (che vede il tuo IP e l'indirizzo del post). 8 lingue dell'interfaccia, backup JSON, esportazione Markdown, copia della voce, avviso di link duplicato, scorciatoie da tastiera (/ e n), foglio di stile per la stampa. Licenza: Apache-2.0 (vedi LICENSE).

@@ -89,7 +89,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. L'onglet Archive fon
 
 ## Licence
 
-MIT — voir le fichier [LICENSE](LICENSE).
+Apache-2.0 — voir le fichier [LICENSE](LICENSE).
 
 ## Auteur
 
@@ -97,5 +97,5 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-Un carnet non officiel, en un seul fichier, pour les publications LinkedIn : un onglet Archive pour le texte que vous collez manuellement, et un onglet Galerie qui affiche les publications publiques via l'iframe d'intégration officielle de LinkedIn. Il n'extrait pas de données de LinkedIn et n'utilise pas son API. Les données sont conservées dans localStorage ; la Galerie contacte www.linkedin.com (qui voit votre IP et l'adresse de la publication). Interface en 8 langues, sauvegarde JSON, export Markdown, copie d'une entrée, avertissement en cas de lien en double, raccourcis clavier (/ et n), feuille de style d'impression. Licence : MIT (voir LICENSE).
+Un carnet non officiel, en un seul fichier, pour les publications LinkedIn : un onglet Archive pour le texte que vous collez manuellement, et un onglet Galerie qui affiche les publications publiques via l'iframe d'intégration officielle de LinkedIn. Il n'extrait pas de données de LinkedIn et n'utilise pas son API. Les données sont conservées dans localStorage ; la Galerie contacte www.linkedin.com (qui voit votre IP et l'adresse de la publication). Interface en 8 langues, sauvegarde JSON, export Markdown, copie d'une entrée, avertissement en cas de lien en double, raccourcis clavier (/ et n), feuille de style d'impression. Licence : Apache-2.0 (voir LICENSE).
 
