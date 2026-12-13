@@ -102,7 +102,7 @@ Descarcă `index.html` și deschide-l în browser. Fila Arhivă funcționează c
 
 ## Licență
 
-MIT — vezi fișierul [LICENSE](LICENSE).
+Apache-2.0 — vezi fișierul [LICENSE](LICENSE).
 
 ## Autor
 

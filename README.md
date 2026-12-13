@@ -102,7 +102,7 @@ Download `index.html` and open it in a browser. The Archive tab works fully offl
 
 ## Licence
 
-MIT — see the [LICENSE](LICENSE) file.
+Apache-2.0 — see the [LICENSE](LICENSE) file.
 
 ## Author
 

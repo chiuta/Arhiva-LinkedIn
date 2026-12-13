@@ -89,7 +89,7 @@ Scarica `index.html` e aprilo in un browser. La scheda Archivio funziona complet
 
 ## Licenza
 
-MIT — vedi il file [LICENSE](LICENSE).
+Apache-2.0 — vedi il file [LICENSE](LICENSE).
 
 ## Autore
 

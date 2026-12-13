@@ -89,7 +89,7 @@ Descarrega `index.html` e abre-o num navegador. O separador Arquivo funciona tot
 
 ## Licença
 
-MIT — ver o ficheiro [LICENSE](LICENSE).
+Apache-2.0 — ver o ficheiro [LICENSE](LICENSE).
 
 ## Autor
 

@@ -89,7 +89,7 @@ Descarga `index.html` y ábrelo en un navegador. La pestaña Archivo funciona po
 
 ## Licencia
 
-MIT — véase el archivo [LICENSE](LICENSE).
+Apache-2.0 — véase el archivo [LICENSE](LICENSE).
 
 ## Autor
 

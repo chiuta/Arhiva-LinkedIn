@@ -89,7 +89,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. L'onglet Archive fon
 
 ## Licence
 
-MIT — voir le fichier [LICENSE](LICENSE).
+Apache-2.0 — voir le fichier [LICENSE](LICENSE).
 
 ## Auteur
 

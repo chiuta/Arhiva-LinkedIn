@@ -89,7 +89,7 @@ Lade `index.html` herunter und öffne sie in einem Browser. Der Tab Archiv funkt
 
 ## Lizenz
 
-MIT — siehe die Datei [LICENSE](LICENSE).
+Apache-2.0 — siehe die Datei [LICENSE](LICENSE).
 
 ## Autor
 

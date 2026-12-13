@@ -89,7 +89,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben. Az Archívu
 
 ## Licenc
 
-MIT — lásd a [LICENSE](LICENSE) fájlt.
+Apache-2.0 — lásd a [LICENSE](LICENSE) fájlt.
 
 ## Szerző
 
