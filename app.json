@@ -23,8 +23,8 @@
   "storageKeys": [
     "arhiva-linkedin.journal"
   ],
-  "sizeBytes": 704985,
-  "sha256": "d749880d061366faafe7fa2bb96dd540d578a23fb28cd0d259f59ba662de8283",
+  "sizeBytes": 736102,
+  "sha256": "65493f8b0bfb5764a2be3b1522a0278d5cefb5dccf94b9c322c3a67754f1b4c4",
   "csp": {
     "present": true,
     "directives": {
@@ -70,6 +70,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -79,7 +80,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -90,6 +91,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -98,5 +100,16 @@
       "bridge"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 74,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 91
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
