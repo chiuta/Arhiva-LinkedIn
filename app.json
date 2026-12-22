@@ -23,13 +23,13 @@
   "storageKeys": [
     "arhiva-linkedin.journal"
   ],
-  "sizeBytes": 739038,
-  "sha256": "43cd058a5c5aa32ae3454d3463b5b5ca6259343276b4851603d0815fcfca0262",
+  "sizeBytes": 741476,
+  "sha256": "0394e90b2fd1e363d27795866d14ad20273853971e00508371868d5d09fdcc25",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×7",
+      "script-src": "sha256×8",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "frame-src": "https://www.linkedin.com",
