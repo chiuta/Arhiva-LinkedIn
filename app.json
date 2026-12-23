@@ -23,8 +23,8 @@
   "storageKeys": [
     "arhiva-linkedin.journal"
   ],
-  "sizeBytes": 741469,
-  "sha256": "6685f287843610b4e698421fc910514029c01d93c249e53cec50ec2560f40f28",
+  "sizeBytes": 746470,
+  "sha256": "5b4c37e916fb7f890974ad9e9c1f3436fdc8273527ce1ab021291db45075be40",
   "csp": {
     "present": true,
     "directives": {
